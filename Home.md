@@ -7,3 +7,4 @@ Welcome to the CSharpGuidelines wiki!
 ```mermaid
 graph TD
    A --> B
+```
